@@ -1,0 +1,11 @@
+# Configurações e dados locais
+.env
+.env.*
+*.backup
+*.dump
+*.log
+pg_hba.conf
+postgresql.conf
+pgpass.conf
+.pgpass
+__pycache__/
